@@ -1,17 +1,25 @@
+import { chatBridge } from "@/lib/products/chat-bridge";
+import { irisChatbot } from "@/lib/products/iris-chatbot";
+
 export const site = {
-  name: "에더랩스",
-  nameEn: "Aether Labs",
-  tagline: "엔터프라이즈 AI로 비즈니스의 복잡한 데이터를 해결합니다",
+  /** Attentive Listening → AL + AI Soft */
+  name: "AL AI Soft",
+  nameEn: "AL AI Soft",
+  nameMeaning: "Attentive Listening",
+  tagline: "경청에서 시작되는 엔터프라이즈 AI",
   description:
-    "자체 개발 AI 엔진으로 기업의 업무 효율을 극대화하고, 안전하게 확장 가능한 디지털 전환을 지원합니다.",
-  ceo: "김도현",
-  businessNumber: "000-00-00000",
-  address: "서울특별시 강남구 테헤란로 000, 00층",
+    "Attentive Listening(AL)을 바탕으로, 기업의 고객·업무 대화를 더 정확히 이해하고 연결하는 AI 소프트웨어를 만듭니다.",
+  ceo: "남충열",
+  address: "경기도 용인시 기흥구 보라동 575-1",
   phone: "02-0000-0000",
   fax: "02-0000-0001",
-  email: "contact@aetherlabs.ai",
+  email: "ncy0002@gmail.com",
   cpo: "이서연",
-  copyright: "© Aether Labs. All rights reserved.",
+  copyright: "© AL AI Soft. All rights reserved.",
+  logo: {
+    mark: "/images/logo-al-ai-soft.svg",
+    markRaster: "/images/al-ai-soft-mark.jpg",
+  },
 };
 
 export const navItems = [
@@ -31,7 +39,8 @@ export const navItems = [
     href: "/solutions",
     children: [
       { label: "제품 라인업", href: "/solutions" },
-      { label: "아이리스 챗봇", href: "/solutions/chatbot" },
+      { label: `${chatBridge.name} 채팅`, href: chatBridge.path },
+      { label: `${irisChatbot.name} 챗봇`, href: irisChatbot.path },
       { label: "AI 엔진·아키텍처", href: "/solutions/architecture" },
       { label: "산업별 적용", href: "/solutions/use-cases" },
       { label: "보안·컴플라이언스", href: "/solutions/security" },

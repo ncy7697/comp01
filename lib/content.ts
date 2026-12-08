@@ -2,6 +2,23 @@ export type ProductCategory = "all" | "knowledge" | "automation" | "analytics";
 
 export const products = [
   {
+    slug: "chat",
+    name: "챗브릿지 기업용 채팅",
+    category: "knowledge" as ProductCategory,
+    summary:
+      "웹사이트 고객 상담과 사내·파트너 업무 대화를 화면 안에서 이어가는 기업용 채팅 솔루션",
+    highlights: ["API UI 커스텀", "서비스 화면 임베드", "고객·사내 통합 대화"],
+    problem:
+      "고객·내부·파트너 문의가 채널마다 흩어져 대화 맥락을 이어가기 어렵습니다.",
+    features: [
+      "웹사이트 화면에서 바로 채팅",
+      "API로 화면단 UI 특화",
+      "사내 부서 간 업무 문의",
+      "파트너·캠페인 페이지 상담",
+    ],
+    integrations: [],
+  },
+  {
     slug: "chatbot",
     name: "아이리스 기업용 챗봇",
     category: "knowledge" as ProductCategory,
@@ -226,7 +243,7 @@ export const industries = ["전체", "금융", "제조", "헬스케어"] as cons
 
 export const leadership = [
   {
-    name: "김도현",
+    name: "남충열",
     role: "CEO",
     bio: "빅테크 AI 플랫폼 리더 출신. 산업 현장형 AI 제품화에 집중합니다.",
   },
@@ -243,7 +260,7 @@ export const leadership = [
 ];
 
 export const milestones = [
-  { year: "2021", text: "에더랩스 설립, 엔터프라이즈 RAG 연구 시작" },
+  { year: "2021", text: "AL AI Soft 설립(Attentive Listening), 엔터프라이즈 AI 연구 시작" },
   { year: "2022", text: "시드 투자 유치, 금융권 PoC 첫 상용화" },
   { year: "2023", text: "On-Premise 배포 라인 출시, 특허 5건 등록" },
   { year: "2024", text: "시리즈 A, 제조·헬스케어 레퍼런스 확대" },
@@ -292,7 +309,7 @@ export const articles = [
   {
     type: "press" as const,
     slug: "series-a-announcement",
-    title: "에더랩스, 시리즈 A 유치… 산업 AI 고도화 가속",
+    title: "AL AI Soft, 시리즈 A 유치… 산업 AI 고도화 가속",
     excerpt: "엔터프라이즈 배포와 보안 역량을 인정받아 성장 자금을 확보했습니다.",
     date: "2025-09-18",
     category: "언론보도",

@@ -6,9 +6,9 @@ import Cta from "@/components/cta";
 import { getProduct, products, techFaqs } from "@/lib/content";
 
 export function generateStaticParams() {
-  // /solutions/chatbot 은 전용 상세 페이지가 담당
+  // /solutions/chat, /solutions/chatbot 은 전용 상세 페이지가 담당
   return products
-    .filter((product) => product.slug !== "chatbot")
+    .filter((product) => product.slug !== "chatbot" && product.slug !== "chat")
     .map((product) => ({ slug: product.slug }));
 }
 

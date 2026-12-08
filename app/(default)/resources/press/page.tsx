@@ -5,7 +5,7 @@ import { articles } from "@/lib/content";
 
 export const metadata = {
   title: "언론보도",
-  description: "에더랩스 관련 언론보도 및 PR",
+  description: "AL AI Soft 관련 언론보도 및 PR",
 };
 
 export default function PressPage() {

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="AL AI Soft">
+  <!-- Attentive Listening mark: AL monogram + listening arcs -->
+  <rect width="64" height="64" rx="16" fill="#0B1220"/>
+  <rect x="1" y="1" width="62" height="62" rx="15" stroke="#312E81" stroke-opacity="0.9"/>
+  <!-- Listening arcs -->
+  <path d="M40 22c4.2 3.2 6.8 7.6 6.8 12.5S44.2 43.8 40 47" stroke="#818CF8" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M45.5 17.5c6 4.6 9.7 10.8 9.7 17.5s-3.7 12.9-9.7 17.5" stroke="#6366F1" stroke-width="2" stroke-linecap="round" stroke-opacity="0.75"/>
+  <!-- AL letters -->
+  <path d="M14 46L24.5 18h4.2L39 46h-4.4l-2.2-6.2H20.4L18.2 46H14zm7.6-10h8.2l-4-11.2L21.6 36z" fill="#E2E8F0"/>
+  <path d="M34 46V18h3.8v24.2H48V46H34z" fill="#C7D2FE"/>
+  <!-- Soft AI accent dot -->
+  <circle cx="48.5" cy="20.5" r="2.2" fill="#22D3EE"/>
+</svg>

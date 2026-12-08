@@ -3,6 +3,8 @@ import Image from "next/image";
 import Link from "next/link";
 import FooterIllustration from "@/public/images/footer-illustration.svg";
 import { site } from "@/lib/site";
+import { chatBridge } from "@/lib/products/chat-bridge";
+import { irisChatbot } from "@/lib/products/iris-chatbot";
 
 export default function Footer() {
   return (
@@ -30,8 +32,13 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link className="text-indigo-200/65 transition hover:text-indigo-500" href="/solutions/chatbot">
-                  아이리스 챗봇
+                <Link className="text-indigo-200/65 transition hover:text-indigo-500" href={chatBridge.path}>
+                  {chatBridge.name} 채팅
+                </Link>
+              </li>
+              <li>
+                <Link className="text-indigo-200/65 transition hover:text-indigo-500" href={irisChatbot.path}>
+                  {irisChatbot.name} 챗봇
                 </Link>
               </li>
               <li>
@@ -127,10 +134,11 @@ export default function Footer() {
             </div>
             <div className="space-y-1 text-sm text-indigo-200/65">
               <p>
-                {site.name} ({site.nameEn})
+                {site.name}
+                <span className="text-gray-600"> · </span>
+                {site.nameMeaning}
               </p>
               <p>대표자 {site.ceo}</p>
-              <p>사업자등록번호 {site.businessNumber}</p>
               <p>{site.address}</p>
               <p>
                 T. {site.phone} · F. {site.fax}

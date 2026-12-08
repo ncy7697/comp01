@@ -21,9 +21,9 @@ export default function CompanyPage() {
       <PageIllustration />
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <PageHero
-          eyebrow="Company"
-          title="연구실의 기술을 넘어, 산업 현장에서 실제로 작동하는 AI"
-          description="기업의 실제 비즈니스 문제를 해결하고 실질적인 ROI를 만들어내는 실용적 AI에 집중합니다."
+          eyebrow="AL AI Soft · Attentive Listening"
+          title="경청에서 시작해, 산업 현장에서 실제로 작동하는 AI"
+          description="Attentive Listening을 바탕으로 기업의 실제 비즈니스 문제를 해결하고, 실질적인 ROI를 만들어내는 실용적 AI에 집중합니다."
         />
 
         <nav className="mb-12 flex flex-wrap justify-center gap-2 text-sm">

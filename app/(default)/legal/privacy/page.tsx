@@ -12,7 +12,7 @@ export default function PrivacyPage() {
     <>
       <PageIllustration />
       <div className="mx-auto max-w-3xl px-4 sm:px-6 pb-20">
-        <PageHero title="개인정보처리방침" description={`${site.name}은(는) 관련 법령에 따라 개인정보를 보호합니다.`} />
+        <PageHero title="개인정보처리방침" description={`${site.name}는 관련 법령에 따라 개인정보를 보호합니다.`} />
         <div className="space-y-6 text-sm leading-7 text-indigo-200/75">
           <section>
             <h2 className="mb-2 text-base font-semibold text-gray-100">1. 수집 항목</h2>

@@ -40,11 +40,14 @@ const nacelle = localFont({
 
 export const metadata = {
   title: {
-    default: "에더랩스 | 엔터프라이즈 AI",
-    template: "%s | 에더랩스",
+    default: "AL AI Soft | Attentive Listening",
+    template: "%s | AL AI Soft",
   },
   description:
-    "자체 개발 AI 엔진으로 기업의 업무 효율을 극대화하고, 안전하게 확장 가능한 디지털 전환을 지원합니다.",
+    "Attentive Listening(AL)을 바탕으로, 기업의 고객·업무 대화를 더 정확히 이해하고 연결하는 AI 소프트웨어를 만듭니다.",
+  icons: {
+    icon: "/images/logo-al-ai-soft.svg",
+  },
 };
 
 export default function RootLayout({

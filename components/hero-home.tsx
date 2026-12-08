@@ -1,6 +1,8 @@
 import Link from "next/link";
-import VideoThumb from "@/public/images/hero-image-01.jpg";
-import ModalVideo from "@/components/modal-video";
+import Image from "next/image";
+// 기존 썸네일 보관: @/public/images/hero-image-01.jpg
+import HeroImage from "@/public/images/hero-al-ai-soft.jpg";
+import SecondaryIllustration from "@/public/images/secondary-illustration.svg";
 
 export default function HeroHome() {
   return (
@@ -51,15 +53,30 @@ export default function HeroHome() {
             </div>
           </div>
 
-          <ModalVideo
-            thumb={VideoThumb}
-            thumbWidth={1104}
-            thumbHeight={576}
-            thumbAlt="제품 소개 영상"
-            video="videos//video.mp4"
-            videoWidth={1920}
-            videoHeight={1080}
-          />
+          <div className="relative" data-aos="fade-up" data-aos-delay={200}>
+            <div
+              className="pointer-events-none absolute bottom-8 left-1/2 -z-10 -ml-28 -translate-x-1/2 translate-y-1/2"
+              aria-hidden="true"
+            >
+              <Image
+                className="md:max-w-none"
+                src={SecondaryIllustration}
+                width={1165}
+                height={1012}
+                alt=""
+              />
+            </div>
+            <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-gray-900 before:via-indigo-500/20 before:to-gray-900">
+              <Image
+                className="opacity-80"
+                src={HeroImage}
+                width={1104}
+                height={576}
+                priority
+                alt="AL AI Soft — Attentive Listening"
+              />
+            </figure>
+          </div>
         </div>
       </div>
     </section>

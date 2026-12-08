@@ -5,7 +5,7 @@ import { articles } from "@/lib/content";
 
 export const metadata = {
   title: "테크 블로그",
-  description: "에더랩스 엔지니어링·AI 기술 아티클",
+  description: "AL AI Soft 엔지니어링·AI 기술 아티클",
 };
 
 export default function BlogPage() {

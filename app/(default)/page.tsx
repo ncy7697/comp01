@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "홈 | 에더랩스",
+  title: "홈",
   description:
-    "비즈니스의 복잡한 데이터를 가장 신뢰할 수 있는 엔터프라이즈 AI로 해결합니다.",
+    "AL AI Soft — Attentive Listening 기반 엔터프라이즈 AI로 고객·업무 대화를 연결합니다.",
 };
 
 import PageIllustration from "@/components/page-illustration";

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import PageIllustration from "@/components/page-illustration";
 import PageHero from "@/components/ui/page-hero";
 import { getJob, jobs } from "@/lib/content";
+import { site } from "@/lib/site";
 
 export function generateStaticParams() {
   return jobs.map((job) => ({ id: job.id }));
@@ -54,7 +55,7 @@ export default async function JobDetailPage({
         </section>
         <div className="flex flex-wrap gap-3 pb-16">
           <a
-            href={`mailto:careers@aetherlabs.ai?subject=${encodeURIComponent(`[지원] ${job.title}`)}`}
+            href={`mailto:${site.email}?subject=${encodeURIComponent(`[지원] ${job.title}`)}`}
             className="btn bg-linear-to-t from-indigo-600 to-indigo-500 text-white"
           >
             지원 메일 보내기

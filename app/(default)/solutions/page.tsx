@@ -25,6 +25,9 @@ export default function SolutionsPage() {
           description="클라우드 SaaS부터 폐쇄망 구축까지, 기업의 보안 정책과 인프라 규모에 맞춰 유연하게 도입할 수 있습니다."
         />
         <div className="mb-8 flex flex-wrap justify-center gap-2 text-sm">
+          <Link href="/solutions/chat" className="rounded-full bg-gray-900 px-3 py-1.5 text-indigo-200/80 hover:text-white">
+            챗브릿지 채팅
+          </Link>
           <Link href="/solutions/chatbot" className="rounded-full bg-gray-900 px-3 py-1.5 text-indigo-200/80 hover:text-white">
             아이리스 챗봇
           </Link>
